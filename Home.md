@@ -13,3 +13,6 @@ https://bitknitting.wordpress.com/2014/02/22/making-an-rfm69-breakout-board/
 
 HiRose DM3D, for Riffle version 0.9: http://www.mouser.com/ds/2/185/e60900232-38395.pdf
 
+### uUSB connector
+
+http://www.adafruit.com/datasheets/1833_MicroB_20329.pdf
