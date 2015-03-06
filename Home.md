@@ -16,3 +16,8 @@ HiRose DM3D, for Riffle version 0.9: http://www.mouser.com/ds/2/185/e60900232-38
 ### uUSB connector
 
 http://www.adafruit.com/datasheets/1833_MicroB_20329.pdf
+
+
+### eeprom
+http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en010817
+
