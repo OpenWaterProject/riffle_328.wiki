@@ -15,7 +15,9 @@ HiRose DM3D, for Riffle version 0.9: http://www.mouser.com/ds/2/185/e60900232-38
 
 ### uUSB connector
 
-http://www.adafruit.com/datasheets/1833_MicroB_20329.pdf
+http://www.adafruit.com/datasheets/1833_MicroB_20329.pdf  <-- use this eventually
+
+for now, using same uUSB as on SparkFun breakout
 
 
 ### eeprom
