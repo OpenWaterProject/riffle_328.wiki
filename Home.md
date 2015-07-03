@@ -3,6 +3,11 @@ Jeff Walker's software repo:
 https://github.com/walkerjeffd/riffle-ito-apps/
 
 
+### Pressure Sensor
+
+- [MS5803](http://cnn.com) 
+
+
 ### Radio
 
 RFM69 references
